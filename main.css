@@ -1,0 +1,26 @@
+h1{
+    color: red;
+}
+h2{
+    color: blue;
+}
+p{
+    text-align: right;
+    color: white;
+}
+
+.descripcion{
+    font-weight: bold;
+    color: blue;
+}
+
+.especial{
+    background-color: violet;
+}
+#encabezado{
+    background-color: green;
+    text-align: center;
+}
+body{
+    background-color: rgb(3, 1, 3);
+}
